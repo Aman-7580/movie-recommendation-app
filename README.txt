@@ -12,7 +12,7 @@ HOW TO RUN THE PROJECT
 2. Open terminal inside the project folder
 3. Run:  pip install -r requirements.txt
 4. Activate virtual environment if needed
-5. Run the app:  python app.py
+5. Run the app:   flask run --debug
 6. Open browser and visit: http://127.0.0.1:5000
 
 -----------------------------------------
